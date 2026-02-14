@@ -108,6 +108,7 @@
 
 ## Tools
 
+- [agentskill.sh](https://agentskill.sh) - Directory of 44k+ skills for Cursor, Claude Code, and Codex with security scanning and `/learn` installer.
 - Compatible tools & utilities
 - Helper scripts
 - Development toolkits

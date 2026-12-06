@@ -84,6 +84,7 @@
 ### Community Extensions
 - Notable community-created extensions
 - Extension development guides
+- [Kling AI Cursor Plugin](https://github.com/klingai-tech/cursor-plugin) - Official Cursor plugin and OAuth 2.1 MCP integration for AI video, image, storyboard, and motion generation.
 
 ## Community
 
